@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css 실습</title>
+<!-- style : css 영역  css 는 디자인 할때 쓰는 것-->
+    <style>
+        /* 전체에 적용 */
+        * {
+            margin: 0; 
+            /* 바깥쪽 여백 */
+            padding: 0;
+            /* 안쪽 여백 */
+        }
+
+        p{ 
+            color: blue;
+            font-weight: bold;
+            font-size: 20px;
+            font-style: italic;
+        }
+        /* 클래스를 쓸 때에는 . */
+        .g-text {
+            color: gray;
+            font-weight: bold;
+        }
+        /* 아이디는 # 아이디와 클래스의 차이점 
+        id 는 딱 한번만 사용 가능 class 는 여러번 사용 가능 */
+        #s-text{
+            color: red;
+            font-size: 30px;
+            background-color: yellow;
+        }   
+
+        a:link {
+            color: purple;
+            text-decoration: none;
+        }
+        a:visited {
+            color: green;
+        }
+        a:hover {
+            color: orange;
+            text-decoration: underline;
+        }
+        a:active {
+            color: red;
+        }
+    </style>
+</head>
+<h3>[테스트] 아래 링크에 마우스를 올리거나 눌러보세요</h3>
+    <a href="https://www.naver.com" target="_blank">네이버로 이동하기 링크</a>
+<body>
+    <h2>css 실습</h2>
+    <p>이것은 명시적 선택자(문단) 연습입니다. 파랑색으로 보입니다.</p> 
+    <a class="g-text">이것은 클래스 선택자 연습입니다.</a>
+    <p id="s-text">이것은 id 선택자 연습입니다</p>
+    <p style="color: green; background-color: black;" >인라인 선택자 연습</p>
+    <!-- css 설정을 끌어오는 게 아니라 그냥 안에다 써버림 -->
+</body>
+</html>

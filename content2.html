@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>자바</th>
+            <th>c언어</th>
+            <th>파이썬</th>
+            <th>sql</th>
+        </tr>
+        <tr>
+            <td colspan="3">프로그래밍</td>
+            <td>데이터베이스</td>
+        </tr>
+        <tr>
+            <td rowspan="2">A</td>
+            <td>B</td>
+            <td>C</td>
+            <td>D</td>
+
+        </tr>
+        <tr>    
+            <td>E</td>
+            <td>F</td>
+            <td>G</td>
+
+
+        </tr>
+
+    </table>
+    <h3>링크와 이미지</h3>
+    <a href="https://www.naver.com" target="_blank">
+        네이버 이동(새창 열기)
+    </a>
+    <img src="sample.jpg" alt="이미지" width="100" height="100" title="이미지 연습">
+
+
+    <!-- ul:목록이 없는 순서 ol:목록이 있는 순서 list쓰는거 : li 한 문단:p , /p 표:table ,/table th한 줄 tr:한 줄 tb:colspan,rowspan
+     하이퍼링크:a 이미지삽입:img 버튼:  라벨:  input: (type:text,passwd,radio,checkbox,name:이걸 담는 박스)-->
+    
+    <h3> 폼과 입력양식</h3>
+        <form action="submit.php" method="post">
+         <label for="uid">아이디</label>
+          <input type="text" id="uid" name="userid"
+         value="guest">
+          <br><br>
+
+          <label for="upw">비밀번호</label>
+         <input type="password" id="upw" name="userpw">
+         <br><br>
+
+         개인정보 동의:
+         <input type="radio" id="agree" name="pri" 
+         value="y" checked >
+            <label for="agree">동의</label>
+
+         <input type="radio" id="diagree" name="pri" 
+         value="n" >
+         <label for="diagree">비동의</label>
+    
+         관심 분야: 
+         <input type="checkbox" id="lang1" name="hobby" value="HTML">
+         <label for="lang1">HTML</label>
+          <input type="checkbox" id="lang2" name="hobby" value="CSS">
+         <label for="lang2">CSS</label><br><br>
+
+         <input type="button" value="중복확인">
+         <input type="reset" value="초기화">
+         <input type="submit" value="전송하기">
+
+
+
+    </form>
+
+</body>
+</html>
